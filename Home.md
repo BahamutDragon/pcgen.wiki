@@ -10,3 +10,7 @@ Those who wish to contact me -
 * gmail
 * .
 * com
+
+Pages:
+* [[Book-Statuses]]
+* [[LST-Editing]]
