@@ -1,7 +1,7 @@
 My standards try to match the PCGen team standards, as I want my sets to be compatible with their 3rd party books.
 
 Directory and Data Set Naming:
-* pcgen/data/d20ogl/publisher_name/category/full_book_name
+* pcgen/data/d20/publisher_name/category/full_book_name
 
 
 a_full_book_name.pcc
@@ -22,6 +22,8 @@ CATEGORY should be Special Ability unless this is a simple chooser or selection 
 Valid CATEGORY - Special Ability, Internal, others TBD as needed.
 
 TYPEs - SpecialQuality or SpecialAttack; for Class Abilities use 'ClassAbility.NameOfClassClassAbility', for Races 'RaceAbility.NameOfRaceRaceAbility'
+
+Update - ClassFeature is the heading I've seen, so I'll use that where it seem appropriate.
 
 SOURECEPAGE is a must, even if it's only a 'p.' that will let us know we need to get a sourcepage. Determining Sourcepage is always the FIRST appearance of an ability (Don't worry if it goes to another page)
 
