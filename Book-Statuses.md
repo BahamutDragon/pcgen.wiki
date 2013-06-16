@@ -1,27 +1,29 @@
 All of these books are unfinished, having only what was needed to play at the time.
 
-# Core Books
+
+# 3.5 Edition
+## Core Books
 
 * Player's Handbook - Close to completion (Testing underway and fixing)
 * Dungeon Master's Guide - Close to completion (Same as above)
 * Monster Manual - Same as above
 
-# Supplements:
+## Supplements:
 * Book of Exalted Deeds - Partial Set
 * Complete Adventurer
 * Complete Arcane
 * Complete Divine
 * Complete Mage (Only has Nightmare Spinner and Spells)
-* Complete Scoundrel - Partial
+* Complete Scoundrel - 90% - Equipment required
 * Complete Warrior
 * Magic Item Compendium
 * Races of Destiny
 * Races of Stone
 * Races of the Wild
-* Spell Compendium - 95% Completed (Planar Domains outstanding)
+* Spell Compendium - 99% - Needs testing
 * Tome of Magic
 
-# Source Books:
+## Source Books:
 * Draconomicon - Partial Set
 * Dragon Magic - Nothing entered
 * Frostburn - Spells
@@ -30,8 +32,8 @@ All of these books are unfinished, having only what was needed to play at the ti
 * Player's Handbook - Spells and (Duskblade/Knight Classes)
 * Sandstorm - Spells
 
-# Settings:
-## Forgotten Realms
+## Settings:
+### Forgotten Realms
 * Champions of Valor
 * City of Splendors Waterdeep
 * Forgotten Realms Campaign Setting
