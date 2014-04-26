@@ -1,4 +1,4 @@
-# Books Statuses, level of completeness. 
+Books Statuses, level of completeness are listed here.  
 
 # 3.5 Edition
 ## Core Books
