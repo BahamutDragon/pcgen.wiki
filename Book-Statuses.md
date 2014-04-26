@@ -1,5 +1,4 @@
-All of these books are unfinished, having only what was needed to play at the time.
-
+# Books Statuses, level of completeness. 
 
 # 3.5 Edition
 ## Core Books
