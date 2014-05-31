@@ -60,6 +60,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Player's Guide to Faerun (Loads with errors! Works)
 * Unapproachable East (Needs conversion)
 * Underdark (Spells only)
+* Shining South (Partial, Loxo and Thri-Kreen Races, and Streamers Spells)
 
 ### Oriental Adventures
 * Oriental Adventures 3.5 conversion 60% Complete
