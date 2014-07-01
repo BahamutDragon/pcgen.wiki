@@ -8,6 +8,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Monster Manual - Needs conversion, but works
 
 ## Supplements:
+* Arms and Equipment
 * Book of Exalted Deeds - 90% Complete (Works)
 * Book of Vile Darkness - 90% Complete (Works) - Needs Updates
 * Complete Adventurer 100% Complete (Works)
@@ -19,10 +20,13 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Complete Warrior 99% Complete
 * Draconomicon 90% Complete
 * Dragon Magic 30% (Spells all present -works )
+* Drow of the Underdark
 * Dungeon Master's Guide II (Feats only, works)
 * Epic Level Handbook (Port from PCGen, works)
 * Expanded Psionics Handbook 90% Complete (Works)
+* Fiend Folio
 * Frostburn - 40% (Spells only)
+* Heroes of Horror
 * Libris Mortis 30% (Spells only)
 * Magic Item Compendium 90% Complete (Works)
 * Magic of Incarnum 100% Complete (works)
@@ -32,17 +36,20 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Player's Handbook II - Spells and Base Clases Classes, feats present but aren't coded up
 * Races of Destiny 20% (Loads without error)
 * Races of Stone 20% (Loads without error)
-* Races of the Wild 20% (Loads without error)
 * Races of the Dragon 90% (Loads without error)
+* Races of the Wild 20% (Loads without error)
 * Sandstorm - Spells only
 * Spell Compendium - 99% (Loads without error)
+* Stormwrack (Some Race and Spells)
 * Tome of Battle 100% Complete
 * Tome of Magic (Binder and Shadowcaster)
+* Unearthed Arcana
 
 ***
 ## Settings:
 ### Dragonlance
 * Campaign (Dragonrider only)
+* Tower of High Sorcery (Wizard Order Support only)
 
 ### Eberron
 * Campaign 60%
@@ -51,6 +58,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 
 ### Forgotten Realms
 ***
+* Champions of Ruin (Feat Support only)
 * Champions of Valor (Needs conversion)
 * City of Splendors Waterdeep (Spells only)
 * Forgotten Realms Campaign Setting (Needs conversion - Loaded as part of Player's Guide to Faerun)
@@ -64,3 +72,81 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 
 ### Oriental Adventures
 * Oriental Adventures 3.5 conversion 60% Complete
+
+### Online Features
+* Fey Feature
+* Spellbook Archive
+* The Minds Eye
+## Green Ronin
+* Advanced Player Manual (10% complete)
+* The Book of fiends (20% complete)
+* The Psychics Handbook (Complete)
+
+## Guardians of Order
+* Big Eyes, Small Mouth Revised
+
+## Homebrew
+* Surface Drow
+* Rich Burlew (Materials from his forum)
+
+## Malhavoc Press
+* Chaositech
+* Module / Return to the Temple of Elemental Evil
+
+
+
+# 3rd Edition
+## Untested /// 
+* Core Books (Moved from 3.5 to 3rd, skills finished and I think Feats)
+* Several incomplete 3rd edition books in process (To be completed mainly on request)
+
+# 4th Edition
+***
+* Player's Handbook
+* Monster Manual
+* Dragon Magazine 364
+* Dragon Magazine 365
+* Forum Support for Homebrew - Goliath
+
+# 5th Edition (Playtest)
+* Core Rules (Playtest version)
+
+# Arcana Evolved (Monte Cook Alternative 3.5 system)
+* Arcana Evolved
+* Arcana Trascendence
+* Spell Treasury
+
+# Dragon Age
+## Green Ronin
+* Players Guide (Set 1 and 2) - 80%
+* Game Masters Guide (Set 1 and 2) 30%
+
+# Modern (d20)
+## Green Ronin
+* Mutants and Masterminds 1st edition (85%)
+* The Psychics Handbook (100%)
+# Mongoose Publishing
+* Babylon5 (30% complete)
+
+# Monte Cook's World of Darkness
+* Core Rulebook (Complete)
+
+# Mutants and Masterminds 3rd edition
+* Core Rulebook (75% complete)
+
+# Pathfinder
+## Troll in the Corner
+* Granny Drake
+
+# Starwars (d20)
+* Core Rulebook (Incomplete)
+
+# Starwars (Edge Edition)
+* Edge of the Empire (65% - Issue with pcgen holding up progress)
+
+# Starwars (Saga Edition)
+* Core Rulebook (Complete)
+
+# True20
+* Core Rulebook (Complete)
+* True Sorcery (Complete)
