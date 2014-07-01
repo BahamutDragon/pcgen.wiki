@@ -4,7 +4,7 @@ Directory and Data Set Naming:
 * pcgen/data/<gamemode>/<publisher_name>/<group>/full_book_name
 
 
-"_full_book_name.pcc"
+"__full_book_name.pcc"
 prefixing the underscore "__" keeps the pcc at the top of the directory for rapid finding and editing.
 
 For the LST files - use the abbreviated book name, Full Book Name = fbn; don't worry about identical names from other books, as long as the names are unique in the folder, we're good. Example:
