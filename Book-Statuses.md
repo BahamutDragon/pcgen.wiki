@@ -88,6 +88,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 ## Homebrew
 * Surface Drow
 * Rich Burlew (Materials from his forum)
+* Michael Treaca - KRULL (3.5 conversion)
 
 ## Malhavoc Press
 * Chaositech
@@ -99,6 +100,13 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 ## Untested /// 
 * Core Books (Moved from 3.5 to 3rd, skills finished and I think Feats)
 * Several incomplete 3rd edition books in process (To be completed mainly on request)
+
+## Supplement
+* Manual of the Planes (Incomplete)
+
+## Homebrew
+* Michael Treaca - KRULL
+
 
 # 4th Edition
 ***
@@ -113,18 +121,19 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 
 # Arcana Evolved (Monte Cook Alternative 3.5 system)
 * Arcana Evolved
-* Arcana Trascendence
+* Arcana Transcendence
 * Spell Treasury
 
 # Dragon Age
 ## Green Ronin
-* Players Guide (Set 1 and 2) - 80%
+* Players Guide (Set 1 and 2) - 90%
 * Game Masters Guide (Set 1 and 2) 30%
 
 # Modern (d20)
 ## Green Ronin
 * Mutants and Masterminds 1st edition (85%)
 * The Psychics Handbook (100%)
+
 # Mongoose Publishing
 * Babylon5 (30% complete)
 
@@ -136,7 +145,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 
 # Pathfinder
 ## Troll in the Corner
-* Granny Drake
+* Granny Drake (complete)
 
 # Starwars (d20)
 * Core Rulebook (Incomplete)
