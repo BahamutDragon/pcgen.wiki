@@ -27,7 +27,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Fiend Folio
 * Frostburn - 40% (Spells only)
 * Heroes of Horror
-* Libris Mortis 30% (Spells only)
+* Libris Mortis 90% (Converted to new standards)
 * Magic Item Compendium 90% Complete (Works)
 * Magic of Incarnum 100% Complete (works)
 * Miniatures Handbook 20% (Spells only)
@@ -59,7 +59,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 
 ### Forgotten Realms
 ***
-* Champions of Ruin (Feat Support only)
+* Champions of Ruin (Feat, Spell and Minimal Class Support)
 * Champions of Valor (Needs conversion)
 * City of Splendors Waterdeep (Spells only)
 * Forgotten Realms Campaign Setting (Needs conversion - Loaded as part of Player's Guide to Faerun)
@@ -81,11 +81,12 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 
 ## Green Ronin
 * Advanced Player Manual (10% complete)
+* Hamanuptra - Book of Days
 * The Book of fiends (20% complete)
 * The Psychics Handbook (Complete)
 
 ## Guardians of Order
-* Big Eyes, Small Mouth Revised
+* Big Eyes, Small Mouth Revised (Not working)
 
 ## Homebrew
 * Surface Drow
@@ -105,8 +106,16 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Core Books (Moved from 3.5 to 3rd, skills finished and I think Feats)
 * Several incomplete 3rd edition books in process (To be completed mainly on request)
 
-## Supplement
+## Supplement - (*) No PCC file for these supplements
+* Defenders of the Faith(*) - Spell File
+* Dragon Magazine(*) - Spell File
+* Epic Level Handbook(*) - Skill File
 * Manual of the Planes (Incomplete)
+* Masters of the Wild(*) - Spell File
+* Psionics Handbook(*) - Skill File
+* Tome and Blood(*) - Spells only
+
+
 
 ## Homebrew
 ### Michael Tresca 
