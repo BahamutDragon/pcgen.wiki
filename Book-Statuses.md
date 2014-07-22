@@ -95,7 +95,9 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Chaositech
 * Module / Return to the Temple of Elemental Evil
 
-
+## Sword and Sorcery
+### Ravenloft
+* Player's Handbook (10% - races)
 
 # 3rd Edition
 ## Untested /// 
