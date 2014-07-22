@@ -88,7 +88,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 
 ## Homebrew
 * Surface Drow
-* Rich Burlew (Materials from his forum)
+* Rich Burlew (Materials from his forum) - incomplete
 * Michael Treaca - KRULL (3.5 conversion)
 
 ## Malhavoc Press
@@ -106,16 +106,24 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Manual of the Planes (Incomplete)
 
 ## Homebrew
-* Michael Treaca - KRULL
+### Michael Tresca 
+* KRULL
+
 
 
 # 4th Edition
 ***
-* Player's Handbook
-* Monster Manual
-* Dragon Magazine 364
-* Dragon Magazine 365
-* Forum Support for Homebrew - Goliath
+# Wizards of the Coast
+## Core
+* Players Handbook - 90% testing needed
+* Monster Manual - 90% testing needed
+
+## Misc
+* Dragon Magazine 364 - 90% testing needed
+* Dragon Magazine 365 - 90% testing needed
+
+## Homebrew
+* Forum Based Races - Goliath
 
 # 5th Edition (Playtest)
 * Core Rules (Playtest version)
@@ -123,17 +131,24 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 # Arcana Evolved (Monte Cook Alternative 3.5 system)
 * Arcana Evolved
 * Arcana Transcendence
-* Spell Treasury
+* Spell Treasury (up to 5th level spells of Simple and complex only)
 
 # Dragon Age
 ## Green Ronin
-* Players Guide (Set 1 and 2) - 90%
-* Game Masters Guide (Set 1 and 2) 30%
+* Players Guide (Set 1 and 2) - Ready for Testing
+* Game Masters Guide (Set 1 and 2) Ready for Testing
 
 # Modern (d20)
 ## Green Ronin
 * Mutants and Masterminds 1st edition (85%)
 * The Psychics Handbook (100%)
+
+## Homebrew
+### Michael Tresca 
+* Aliens (40%)
+* Friday the 13th (20%)
+* Esuvee (Complete)
+
 
 # Mongoose Publishing
 * Babylon5 (30% complete)
@@ -146,7 +161,8 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 
 # Pathfinder
 ## Troll in the Corner
-* Granny Drake (complete)
+* Granny Drake (Complete)
+
 ## Rite Publishing
 * Wyrd of Questhaven (Complete)
 
@@ -154,7 +170,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Core Rulebook (Incomplete)
 
 # Starwars (Edge Edition)
-* Edge of the Empire (65% - Issue with pcgen holding up progress)
+* Edge of the Empire (67% Talent Trees not complete, rest of items in place)
 
 # Starwars (Saga Edition)
 * Core Rulebook (Complete)
