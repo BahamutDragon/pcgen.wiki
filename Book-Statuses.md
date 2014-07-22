@@ -44,6 +44,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Tome of Battle 100% Complete
 * Tome of Magic (Binder and Shadowcaster)
 * Unearthed Arcana
+* Weapons of Legacy (All entered except Items)
 
 ***
 ## Settings:
@@ -146,6 +147,8 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 # Pathfinder
 ## Troll in the Corner
 * Granny Drake (complete)
+## Rite Publishing
+* Wyrd of Questhaven (Complete)
 
 # Starwars (d20)
 * Core Rulebook (Incomplete)
