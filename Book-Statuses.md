@@ -16,7 +16,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Complete Divine 60% Complete (Works)
 * Complete Mage 90% Complete
 * Complete Psionic 99% Complete
-* Complete Scoundrel - 90% - Equipment required
+* Complete Scoundrel - 99% - Review Required
 * Complete Warrior 99% Complete
 * Draconomicon 90% Complete
 * Dragon Magic 30% (Spells all present -works )
@@ -43,7 +43,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Stormwrack (Some Race and Spells)
 * Tome of Battle 100% Complete
 * Tome of Magic (Binder and Shadowcaster)
-* Unearthed Arcana
+* Unearthed Arcana - Ready for Review
 * Weapons of Legacy (All entered except Items)
 
 ***
@@ -62,11 +62,10 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Champions of Ruin (Feat, Spell and Minimal Class Support)
 * Champions of Valor (Needs conversion)
 * City of Splendors Waterdeep (Spells only)
-* Forgotten Realms Campaign Setting (Needs conversion - Loaded as part of Player's Guide to Faerun)
 * Lost Empires of Faerun (5%)
 * Magic of Faerun  (Needs conversion)
 * Monsters of Faerun  (Needs conversion)
-* Player's Guide to Faerun (Loads with errors! Works)
+* Player's Guide to Faerun (Works, needs review)
 * Unapproachable East (Needs conversion)
 * Underdark (Spells only)
 * Shining South (Partial, Loxo and Thri-Kreen Races, and Streamers Spells)
@@ -75,13 +74,13 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Oriental Adventures 3.5 conversion 60% Complete
 
 ### Online Features
-* Fey Feature
-* Spellbook Archive
-* The Minds Eye
+* Fey Feature - Ready for Review
+* Spellbook Archive - Ready for Review
+* The Minds Eye - Ready for Review
 
 ## Green Ronin
 * Advanced Player Manual (10% complete)
-* Hamanuptra - Book of Days
+* Hamanuptra - Book of Days - Ready for Review
 * The Book of fiends (20% complete)
 * The Psychics Handbook (Complete)
 
@@ -89,17 +88,17 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Big Eyes, Small Mouth Revised (Not working)
 
 ## Homebrew
-* Surface Drow
-* Rich Burlew (Materials from his forum) - incomplete
-* Michael Treaca - KRULL (3.5 conversion)
+* Surface Drow - Complete
+* Rich Burlew (Materials from his forum) - Incomplete
+* Michael Treaca - KRULL (3.5 conversion) - Incomplete
 
 ## Malhavoc Press
-* Chaositech
+* Chaositech - Minimal Work
 * Module / Return to the Temple of Elemental Evil
 
 ## Sword and Sorcery
 ### Ravenloft
-* Player's Handbook (10% - races)
+* Player's Handbook - Ready for Review
 
 # 3rd Edition
 ## Untested /// 
@@ -141,14 +140,14 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Core Rules (Playtest version)
 
 # Arcana Evolved (Monte Cook Alternative 3.5 system)
-* Arcana Evolved
-* Arcana Transcendence
+* Arcana Evolved (Classes and 5th level or lower spells, feats, no equipment)
+* Arcana Transcendence (Does not work)
 * Spell Treasury (up to 5th level spells of Simple and complex only)
 
 # Dragon Age
 ## Green Ronin
 * Players Guide (Set 1 and 2) - Ready for Testing
-* Game Masters Guide (Set 1 and 2) Ready for Testing
+* Game Masters Guide (Set 1 and 2) - Ready for Testing
 
 # Modern (d20)
 ## Green Ronin
