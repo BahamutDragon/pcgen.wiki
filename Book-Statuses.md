@@ -39,6 +39,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Races of the Dragon 90% (Loads without error)
 * Races of the Wild 20% (Loads without error)
 * Sandstorm - Spells only
+* Savage Species - Master of Flies only
 * Spell Compendium - 99% (Loads without error)
 * Stormwrack (Some Race and Spells)
 * Tome of Battle 100% Complete
@@ -136,8 +137,9 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 ## Homebrew
 * Forum Based Races - Goliath
 
-# 5th Edition (Playtest)
+# 5th Edition
 * Core Rules (Playtest version)
+* Basic Rules (Free set) - 20%
 
 # Arcana Evolved (Monte Cook Alternative 3.5 system)
 * Arcana Evolved (Classes and 5th level or lower spells, feats, no equipment)
