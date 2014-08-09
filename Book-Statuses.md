@@ -1,6 +1,6 @@
 Books Statuses, level of completeness are listed here.  
 
-# 3.5 Edition
+# D&D 'Dungeons and Dragons' 3.5 Edition
 ## Core Books
 Loaded by the main source "Dungeons & Dragons - Core Books"
 * Player's Handbook - Completed
@@ -28,11 +28,11 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Frostburn - 40% (Spells only)
 * Heroes of Horror
 * Libris Mortis 90% (Converted to new standards)
-* Magic Item Compendium 90% Complete (Works)
+* Magic Item Compendium Complete - needs review
 * Magic of Incarnum 100% Complete (works)
 * Miniatures Handbook 20% (Spells only)
-* Monster Manual II - (Don't use)
-* Monster Manuel III - (Don't use)
+* Monster Manual II - (Do not use)
+* Monster Manuel III - (Do not use)
 * Player's Handbook II - Spells and Base Clases Classes, feats present but aren't coded up
 * Races of Destiny 20% (Loads without error)
 * Races of Stone 20% (Loads without error)
@@ -101,7 +101,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 ### Ravenloft
 * Player's Handbook - Ready for Review
 
-# 3rd Edition
+# D&D 'Dungeons and Dragons' 3rd Edition
 ## Untested /// 
 * Core Books (Moved from 3.5 to 3rd, skills finished and I think Feats)
 * Several incomplete 3rd edition books in process (To be completed mainly on request)
@@ -123,7 +123,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 
 
 
-# 4th Edition
+# D&D 'Dungeons and Dragons' 4th Edition
 ***
 # Wizards of the Coast
 ## Core
@@ -137,9 +137,9 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 ## Homebrew
 * Forum Based Races - Goliath
 
-# 5th Edition
+# D&D 'Dungeons and Dragons' 5th Edition
 * Core Rules (Playtest version)
-* Basic Rules (Free set) - 20%
+* Basic Rules (Free set) - Ready for testing.
 
 # Arcana Evolved (Monte Cook Alternative 3.5 system)
 * Arcana Evolved (Classes and 5th level or lower spells, feats, no equipment)
