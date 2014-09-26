@@ -140,6 +140,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 ## Wizards of the Coast
 * Core Rules (Playtest version)
 * Basic Rules (Free set) - Ready for testing.
+* Player's Handbook (50% complete - Additional classes need to be added, updates required, streamline magic set up) Testing appreciated, should load with minimal errors.
 
 # Arcana Evolved (Monte Cook Alternative 3.5 system)
 ## Malhavoc Press
