@@ -13,7 +13,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Book of Vile Darkness - 90% Complete (Works) - Needs Updates
 * Complete Adventurer 100% Complete (Works)
 * Complete Arcane 90% Complete (Works)
-* Complete Champion 80% Complete (Classes need abilities implemented)
+* Complete Champion - Complete
 * Complete Divine 60% Complete (Works)
 * Complete Mage 90% Complete
 * Complete Psionic 99% Complete
