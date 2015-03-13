@@ -146,6 +146,9 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Dungeon Master's Guide (Completed)
 * Monster Manual (In-Progress, not ready)
 
+### Supplements
+Elemental Evil Player's Companion (Complete)
+
 ### Web Articles
 * Unearthed Arcana - Eberron
 
