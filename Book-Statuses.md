@@ -23,6 +23,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Dragon Magic 30% (Spells all present -works )
 * Drow of the Underdark (ACFs, Feats and Spells present)
 * Dungeon Master's Guide II (Feats only, works)
+* Dungeonscape - Complete
 * Epic Level Handbook (Port from PCGen, works)
 * Expanded Psionics Handbook 90% Complete (Works)
 * Fiend Folio (Ghostly Visage implemented only)
@@ -36,7 +37,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Monster Manuel III - (Do not use)
 * Player's Handbook II (80% Complete - Classes cleaned up, Feats in place, spells present)
 * Races of Destiny 20% (Loads without error)
-* Races of Stone 20% (Loads without error)
+* Races of Stone 70% (Loads without error) - Missing Prestige Classes
 * Races of the Dragon 90% (Loads without error)
 * Races of the Wild 20% (Loads without error)
 * Sandstorm - Spells & domains only
@@ -147,10 +148,13 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Monster Manual (In-Progress, not ready)
 
 ### Supplements
-Elemental Evil Player's Companion (Complete)
+* Elemental Evil Player's Companion (Complete)
+* Unearthed Arcana: Waterborne Adventures (Complete)
+
 
 ### Web Articles
 * Unearthed Arcana - Eberron
+* New Modern d20 Campaign
 
 ### Older Materials
 * Core Rules D&D Next (Playtest version)
