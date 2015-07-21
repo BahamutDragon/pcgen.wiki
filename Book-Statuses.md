@@ -73,6 +73,9 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Underdark (Spells only)
 * Shining South (Partial, Loxo and Thri-Kreen Races, and Streamers Spells)
 
+### Ghostwalk
+* Ghostwalk 3.5 conversion (99% complete)
+
 ### Oriental Adventures
 * Oriental Adventures 3.5 conversion 60% Complete
 
