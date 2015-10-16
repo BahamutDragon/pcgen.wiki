@@ -11,10 +11,11 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Arms and Equipment 90% (Some items missing)
 * Book of Exalted Deeds - 90% Complete (Works) - Some class features not implemented
 * Book of Vile Darkness - 90% Complete (Works) - Needs Updates
+* Cityscape - 90% (Works)
 * Complete Adventurer 100% Complete (Works)
 * Complete Arcane 95% Complete (Works)
 * Complete Champion - Complete
-* Complete Divine 60% Complete (Works - missing several prestige classes)
+* Complete Divine 90% Complete (Works)
 * Complete Mage - Complete
 * Complete Psionic - Complete
 * Complete Scoundrel - Complete
@@ -27,13 +28,14 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Epic Level Handbook (Port from PCGen, works)
 * Expanded Psionics Handbook 95% Complete (Works)
 * Fiend Folio (Ghostly Visage implemented only)
+* Fiendish Codex II - Complete
 * Frostburn - 40% (Spells only)
 * Heroes of Horror (Dread Necromancer, Ghostly Visage, domains and races)
 * Libris Mortis 90% (Converted to new standards)
 * Magic Item Compendium - Complete - needs review
 * Magic of Incarnum - Complete (works)
 * Miniatures Handbook 20% (Spells only)
-* Monster Manual II - (Do not use)
+* Monster Manual II - (Loads, but old info)
 * Monster Manuel III - (Do not use)
 * Player's Handbook II (80% Complete - Classes cleaned up, Feats in place, spells present)
 * Races of Destiny 20% (Loads without error)
@@ -91,7 +93,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * The Psychics Handbook (Complete)
 
 ## Guardians of Order
-* Big Eyes, Small Mouth Revised (Not working)
+* Big Eyes, Small Mouth Revised (5% - not working)
 
 ## Homebrew
 * Andy Collins (Materials from his website) - 80% complete
@@ -104,6 +106,9 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Chaositech - Minimal Work
 * Module / Return to the Temple of Elemental Evil (Complete)
 
+## Paizo
+* Dragon Compendium, Vol 1 (Race Tibbit only)
+
 ## Skortched Urf' Studios
 * Fantasy Firearms (Complete)
 * More Mighty Than Steel (Complete)
@@ -111,6 +116,10 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 ## Sword and Sorcery
 ### Ravenloft
 * Player's Handbook - Ready for Review
+### World of Warcraft
+* Core Campaign (75%)
+
+
 
 # D&D 'Dungeons and Dragons' 3rd Edition
 ## Wizards of the Coast - UNTESTED
@@ -148,7 +157,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 ## Wizards of the Coast
 * Player's Handbook (Completed)
 * Dungeon Master's Guide (Completed)
-* Monster Manual (In-Progress, not ready)
+* Monster Manual (Partial Support)
 
 ### Supplements
 * Elemental Evil Player's Companion (Complete)
@@ -214,6 +223,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 ## Fantasy Flight Games
 * Edge of the Empire (Complete)
 * Age of Rebellion (Requested - no work yet)
+* Age of Force and Destiny (Requested - no work yet)
 
 # Starwars (Saga Edition)
 ## Wizards of the Coast
