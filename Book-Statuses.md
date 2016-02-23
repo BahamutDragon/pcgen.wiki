@@ -117,7 +117,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 ### Ravenloft
 * Player's Handbook - Ready for Review
 ### World of Warcraft
-* Core Campaign (75%)
+* Core Campaign (80%)
 
 
 
