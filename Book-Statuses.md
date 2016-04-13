@@ -34,7 +34,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Libris Mortis 90% (Converted to new standards)
 * Magic Item Compendium - Complete - needs review
 * Magic of Incarnum - Complete (works)
-* Miniatures Handbook 20% (Spells only)
+* Miniatures Handbook 25% (Spells and Marshal class only)
 * Monster Manual II - (Loads, but old info)
 * Monster Manuel III - (Do not use)
 * Player's Handbook II (80% Complete - Classes cleaned up, Feats in place, spells present)
