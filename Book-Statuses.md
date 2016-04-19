@@ -20,8 +20,9 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Complete Psionic - Complete
 * Complete Scoundrel - Complete
 * Complete Warrior - Complete
+* Deities and Demigods - ???
 * Draconomicon 90% Complete
-* Dragon Magic 30% (Spells all present -works )
+* Dragon Magic 50% (Spells all present, some races added)
 * Drow of the Underdark (ACFs, Feats and Spells present)
 * Dungeon Master's Guide II (Feats only, works)
 * Dungeonscape - Complete
@@ -32,11 +33,13 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Frostburn - 40% (Spells only)
 * Heroes of Horror (Dread Necromancer, Ghostly Visage, domains and races)
 * Libris Mortis 90% (Converted to new standards)
+* Lords of Madness - 95%
 * Magic Item Compendium - Complete - needs review
 * Magic of Incarnum - Complete (works)
 * Miniatures Handbook 25% (Spells and Marshal class only)
 * Monster Manual II - (Loads, but old info)
-* Monster Manuel III - (Do not use)
+* Monster Manual III - (Do not use)
+* Monster Manual IV - Justice Archon only
 * Player's Handbook II (80% Complete - Classes cleaned up, Feats in place, spells present)
 * Races of Destiny 20% (Loads without error)
 * Races of Stone 70% (Loads without error) - Missing Prestige Classes
@@ -46,6 +49,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Savage Species - Master of Flies only
 * Spell Compendium - Complete
 * Stormwrack (Some Race and Spells)
+* Sword and Fist (not usable in 3.5e)
 * Tome of Battle (Complete)
 * Tome of Magic (Binder and Shadowcaster)
 * Unearthed Arcana - Ready for Review (Gestalt Rules enabled)
