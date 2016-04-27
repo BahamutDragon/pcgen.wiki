@@ -168,6 +168,8 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Unearthed Arcana: Waterborne Adventures (Complete)
 * Unearthed Arcane: Psionics (Complete)
 
+### Forgotten Realms Campaign Settings
+* Sword Coast Adventurers Guide - Complete (Except Equipment Kits)
 
 ### Web Articles
 * Unearthed Arcana: Eberron
