@@ -71,6 +71,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Champions of Ruin (only missing classes Shade Hunter, Thayan Gladiator, and Vengeance Knight)
 * Champions of Valor (Appear complete)
 * City of Splendors Waterdeep (Needs testing)
+* Dragons of Faerun - WE - City of Wyrmshadows
 * Lost Empires of Faerun (5%)
 * Magic of Faerun  (Needs conversion)
 * Monsters of Faerun  (Needs conversion)
