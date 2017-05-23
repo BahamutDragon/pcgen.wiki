@@ -72,7 +72,7 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Champions of Valor (Appear complete)
 * City of Splendors Waterdeep (Needs testing)
 * Dragons of Faerun - WE - City of Wyrmshadows
-* Lost Empires of Faerun (5%)
+* Lost Empires of Faerun (100%)
 * Magic of Faerun  (Needs conversion)
 * Monsters of Faerun  (Needs conversion)
 * Player's Guide to Faerun (Recently revised, includes Campaign Setting)
