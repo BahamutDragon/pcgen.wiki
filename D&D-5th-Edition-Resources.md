@@ -1,3 +1,5 @@
+[Book Status Link](https://github.com/BahamutDragon/pcgen/wiki/Book-Statuses)
+
 # D&D 'Dungeons and Dragons' 5th Edition
 ## Wizards of the Coast
 ### Core Books
