@@ -123,3 +123,9 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Player's Handbook - Ready for Review
 ### World of Warcraft
 * Core Campaign (80%)
+
+# Arcana Evolved (Monte Cook Alternative 3.5 system)
+## Malhavoc Press
+* Arcana Evolved (Classes and 5th level or lower spells, feats, no equipment)
+* Arcana Transcendence (Does not work)
+* Spell Treasury (up to 5th level spells of Simple and complex only)
