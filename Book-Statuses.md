@@ -1,89 +1,11 @@
 Books Statuses, level of completeness are listed here.  
 
->>Insert Link to D&D 3.5 Resources
+[3e Book Status](https://github.com/BahamutDragon/pcgen/wiki/D&D-3rd-Edition-Resources)
+[3.5 Book Status](https://github.com/BahamutDragon/pcgen/wiki/D&D-3.5-Edition-Resources)
+[4e Book Status](https://github.com/BahamutDragon/pcgen/wiki/D&D-4e-Resources)
+[5e Book Status](https://github.com/BahamutDragon/pcgen/wiki/D&D-5th-Edition-Resources)
 
-
-# D&D 'Dungeons and Dragons' 3rd Edition
-## Wizards of the Coast - UNTESTED
-* Core Books (Moved from 3.5 to 3rd, skills finished and I think Feats)
-* Several incomplete 3rd edition books in process (To be completed mainly on request)
-
-## Supplement - (*) No PCC file for these supplements
-* Defenders of the Faith(*) - Spell File
-* Dragon Magazine(*) - Spell File
-* Epic Level Handbook(*) - Skill File
-* Manual of the Planes (Incomplete)
-* Masters of the Wild(*) - Spell File
-* Psionics Handbook(*) - Skill File
-* Tome and Blood(*) - Spells only
-
-## Homebrew
-### Michael Tresca 
-* KRULL - ready for review
-
-# D&D 'Dungeons and Dragons' 4th Edition
-***
-## Wizards of the Coast
-### Core
-* Players Handbook - 90% testing needed
-* Monster Manual - 90% testing needed
-
-### Misc
-* Dragon Magazine 364 - 90% testing needed
-* Dragon Magazine 365 - 90% testing needed
-
-### Homebrew
-* Forum Based Races - Goliath
-
-# D&D 'Dungeons and Dragons' 5th Edition
-## Wizards of the Coast
-### Core Books
-* Player's Handbook (Completed)
-* Dungeon Master's Guide (Completed)
-* Monster Manual (Partial Support)
-
-### Supplements
-* Elemental Evil Player's Companion (Complete)
-* Unearthed Arcana: Waterborne Adventures (Complete)
-* Unearthed Arcane: Psionics v3 (Complete)
-* Volo's Guide to Monsters
-* Xanather's Guide to Everything
-
-### Forgotten Realms Campaign Settings
-* Sword Coast Adventurers Guide - Complete (Except Equipment Kits)
-* Plan Shift: Innistrad
-
-### Module Support
-* Out of the Abyss
-* Tyranny of Dragons (Bonds)
-
-
-### Web Articles
-* Unearthed Arcana: Eberron
-* New Modern d20 Campaign
-
-## 5e Dungeon Master's Guild Resources
-### Critical Role
-* Gunslinger Fighter Archetype
-* Tal'Dorei Campaign Setting
-* Witch Hunter Class *(Old version, use Blood Hunter for latest version)
-* Blood Hunter Class
-* Dragon Knight Class
-* Kitsune (Race)
-* Lightborn (Race)
-* DnD Wiki resource
-
-
-### Older Materials
-* Core Rules D&D Next (Playtest version)
-* Basic Rules D&D Next (Free set) - Ready for testing.
-
-
-# Arcana Evolved (Monte Cook Alternative 3.5 system)
-## Malhavoc Press
-* Arcana Evolved (Classes and 5th level or lower spells, feats, no equipment)
-* Arcana Transcendence (Does not work)
-* Spell Treasury (up to 5th level spells of Simple and complex only)
+Dragon Age, Modern d20, and more below...
 
 # Dragon Age - Needs OS
 ## Green Ronin
