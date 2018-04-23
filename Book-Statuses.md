@@ -1,9 +1,10 @@
 Books Statuses, level of completeness are listed here.  
 
-[3e Book Status](https://github.com/BahamutDragon/pcgen/wiki/D&D-3rd-Edition-Resources)
-[3.5 Book Status](https://github.com/BahamutDragon/pcgen/wiki/D&D-3.5-Edition-Resources)
-[4e Book Status](https://github.com/BahamutDragon/pcgen/wiki/D&D-4e-Resources)
-[5e Book Status](https://github.com/BahamutDragon/pcgen/wiki/D&D-5th-Edition-Resources)
+## Major Edition Books:
+* [3e Book Status](https://github.com/BahamutDragon/pcgen/wiki/D&D-3rd-Edition-Resources)
+* [3.5 Book Status](https://github.com/BahamutDragon/pcgen/wiki/D&D-3.5-Edition-Resources)
+* [4e Book Status](https://github.com/BahamutDragon/pcgen/wiki/D&D-4e-Resources)
+* [5e Book Status](https://github.com/BahamutDragon/pcgen/wiki/D&D-5th-Edition-Resources)
 
 Dragon Age, Modern d20, and more below...
 
