@@ -9,8 +9,19 @@
 
 ### Supplements
 * Elemental Evil Player's Companion (Complete)
-* Unearthed Arcana: Waterborne Adventures (Complete)
-* Unearthed Arcane: Psionics v3 (Complete)
+* Mordenkainen's Tome of Foes
+* Unearthed Arcana:
+** Artificer
+** Barbarian Primal Path
+** Eberron
+** Feats
+** Feats for Skills
+** Psionics v3 (Complete)
+** Sorcerer (Stone Sorcerer only)
+** That Old Black Magic
+** Three Subclasses 
+** Warlock and Wizard
+** Waterborne Adventures (Complete)
 * Volo's Guide to Monsters
 * Xanather's Guide to Everything
 
@@ -22,9 +33,7 @@
 * Out of the Abyss
 * Tyranny of Dragons (Bonds)
 
-
 ### Web Articles
-* Unearthed Arcana: Eberron
 * New Modern d20 Campaign
 
 ## 5e Dungeon Master's Guild Resources
@@ -41,4 +50,4 @@
 
 ### Older Materials
 * Core Rules D&D Next (Playtest version)
-* Basic Rules D&D Next (Free set) - Ready for testing.
+* Basic Rules D&D Next (Free set).
