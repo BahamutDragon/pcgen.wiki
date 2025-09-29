@@ -8,7 +8,6 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Monster Manual (Complete)
 
 ## Supplements:
-* Arms and Equipment 90% (Some items missing)
 * Book of Exalted Deeds - 90% Complete (Works) - Some class features not implemented
 * Book of Vile Darkness - 90% Complete (Works) - Needs Updates
 * Cityscape - 90% (Works)
@@ -20,7 +19,6 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Complete Psionic - Complete
 * Complete Scoundrel - Complete
 * Complete Warrior - Complete
-* Deities and Demigods - ???
 * Draconomicon 90% Complete
 * Dragon Magic 50% (Spells all present, some races added)
 * Drow of the Underdark (ACFs, Feats and Spells present)
@@ -49,11 +47,11 @@ Loaded by the main source "Dungeons & Dragons - Core Books"
 * Savage Species - Master of Flies only
 * Spell Compendium - Complete
 * Stormwrack (Some Race and Spells)
-* Sword and Fist (not usable in 3.5e)
 * Tome of Battle (Complete)
 * Tome of Magic (Binder and Shadowcaster)
 * Unearthed Arcana - Ready for Review (Gestalt Rules enabled)
 * Weapons of Legacy - Ready for Review
+
 
 ***
 ## Settings:
