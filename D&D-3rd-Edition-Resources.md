@@ -13,6 +13,10 @@
 * Masters of the Wild(*) - Spell File
 * Psionics Handbook(*) - Skill File
 * Tome and Blood(*) - Spells only
+* Sword and Fist
+* Arms and Equipment 90% (Some items missing)
+* Deities and Demigods - ???
+
 
 ## Homebrew
 ### Michael Tresca 
